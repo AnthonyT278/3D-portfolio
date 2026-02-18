@@ -81,7 +81,7 @@ const Contact = () => {
                 </div>
 
                 <div>
-                  <label htmlFor="message">Your Message</label>
+                  <label htmlFor="message">Your Message </label>
                   <textarea
                     id="message"
                     name="message"
